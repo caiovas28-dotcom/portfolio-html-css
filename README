@@ -1,0 +1,53 @@
+# 💻 Portfólio Pessoal - Caio Vasconcelos
+
+Este é meu primeiro projeto desenvolvido utilizando **HTML e CSS**, com o objetivo de praticar estruturação de páginas e estilização.
+
+## 📌 Sobre o Projeto
+
+O projeto consiste em uma página de portfólio simples contendo:
+
+- Seção "Sobre mim"
+- Seção de Projetos
+- Seção de Contato
+- Navegação interna com âncoras
+- Estilização com CSS
+- Efeitos simples de hover
+
+## 🛠 Tecnologias Utilizadas
+
+- HTML5
+- CSS3
+
+## 🎯 Objetivo
+
+Praticar:
+
+- Estrutura semântica com HTML
+- Organização de layout
+- Estilização com CSS
+- Uso de classes e IDs
+- Navegação interna com links âncora
+- Efeitos visuais com `:hover` e `transition`
+
+## 🚀 Aprendizados
+
+Durante o desenvolvimento deste projeto, aprendi:
+
+- Como estruturar uma página completa
+- Separação de responsabilidades entre HTML e CSS
+- Organização de seções
+- Criação de layout centralizado com `margin: 0 auto`
+- Aplicação de efeitos visuais simples
+
+## 📷 Preview
+
+(Adicione aqui um print do projeto depois)
+
+## 📬 Contato
+
+- Email: caiovas28@gmail.com  
+- LinkedIn: https://www.linkedin.com/in/caio-duraes-vasconcelos
+
+---
+
+📚 Projeto desenvolvido para fins de estudo durante o curso de Análise e Desenvolvimento de Sistemas.
